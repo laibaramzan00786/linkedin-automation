@@ -49,3 +49,14 @@ To run the project locally:
    npm run dev
 
 3. Open http://localhost:3000 in your browser.
+## Repository Structure
+
+The project is organized into the following directories:
+
+- `app/` - Application routes and pages.
+- `components/` - Reusable UI components.
+- `hooks/` - Custom React hooks.
+- `lib/` - Shared utilities and libraries.
+- `public/` - Static assets.
+- `services/` - Application service logic.
+- `types/` - TypeScript type definitions.
